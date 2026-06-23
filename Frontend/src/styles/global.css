@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* ===========================
+   ROOT & RESET
+=========================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --black: #0a0a0b;
+    --black2: #111114;
+    --black3: #18181c;
+    --wine: #722F37;
+    --wine-rgb: 114, 47, 55;
+    --wine-light: #8B0000;
+    --wine-glow: rgba(114, 47, 55, 0.35);
+    --wine-soft: rgba(114, 47, 55, 0.15);
+    --text: #e8e8f0;
+    --text-sub: #888899;
+    --border: rgba(114, 47, 55, 0.25);
+    --border-soft: rgba(255, 255, 255, 0.07);
+    --glass: rgba(255, 255, 255, 0.04);
+    --glass2: rgba(255, 255, 255, 0.07);
+    --sidebar-w: 260px;
+    --sidebar-collapsed: 70px;
+    --nav-h: 62px;
+    --radius: 14px;
+    --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--black);
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--black2);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--wine);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--wine-light);
+}
+
+/* Shared Buttons */
+.nav-btn {
+    background: var(--glass2);
+    border: 1px solid var(--border-soft);
+    color: var(--text-sub);
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+}
+
+.nav-btn:hover,
+.nav-btn.nav-active {
+    background: var(--wine-soft);
+    border-color: var(--wine);
+    color: #fff;
+}
+
+.nav-btn-outline {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-sub);
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+}
+
+.nav-btn-outline:hover {
+    border-color: var(--wine);
+    color: #fff;
+    background: var(--wine-soft);
+}
+
+.nav-btn-wine {
+    background: var(--wine);
+    border: 1px solid var(--wine-light);
+    color: #fff;
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+}
+
+.nav-btn-wine:hover {
+    background: var(--wine-light);
+    box-shadow: 0 0 16px var(--wine-glow);
+}

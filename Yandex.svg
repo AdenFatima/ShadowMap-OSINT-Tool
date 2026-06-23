@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 685.36875 2114.6810000000005" width="685.36875" height="2114.6810000000005" style="--bg:#1F1F1F;--fg:#CCCCCC;--line:#CCCCCC;--accent:#0078D4;--muted:#CCCCCCCC;--surface:#181818;--border:#CCCCCC;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="Start" data-to="Multer" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="280.8295,76.9 280.82949999999994,124.90000000000006" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Multer" data-to="Reject" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Size &gt; 10MB OR Not Image Mime" points="244.6438333333333,305.8283333333333 244.6438333333333,1600.6810000000003 153.59999999999997,1600.6810000000003 153.59999999999997,1680.9810000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Multer" data-to="SaveTemp" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Valid Image &amp; &lt; 10MB" points="317.01516666666663,305.8283333333334 317.01516666666663,378.014 408.0589999999999,378.014 408.05899999999997,458.314" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SaveTemp" data-to="DB_Init" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="408.05899999999997,495.214 408.05899999999997,543.214" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DB_Init" data-to="ReadBuffer" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="408.05899999999997,597.0140000000001 408.0589999999999,645.0140000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ReadBuffer" data-to="YandexPOST" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="408.0589999999999,698.8140000000001 408.05899999999997,746.8140000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="YandexPOST" data-to="CBIR_Data" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="408.05899999999997,783.7139999999999 408.0589999999999,831.7139999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CBIR_Data" data-to="SSRF_Check" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="408.0589999999999,868.614 408.0589999999999,916.614" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SSRF_Check" data-to="SSRF_Error" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="No / Potential SSRF Attack" points="367.7978333333333,1117.9198333333334 367.7978333333333,1753.8810000000003 296.94624999999996,1753.8810000000003 296.94624999999996,1825.7310000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SSRF_Check" data-to="YandexSearch" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Yes / Secure Domain" points="448.3201666666666,1117.9198333333334 448.3201666666666,1194.181 519.17175,1194.181 519.17175,1274.481" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="YandexSearch" data-to="RegexParse" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="519.17175,1311.381 519.17175,1359.381" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RegexParse" data-to="AJAX_Payload" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="519.17175,1413.181 519.17175,1461.181" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AJAX_Payload" data-to="YandexAJAX" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="519.17175,1514.981 519.17175,1562.981" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="YandexAJAX" data-to="JSON_Extract" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="519.17175,1599.881 519.17175,1647.881" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="JSON_Extract" data-to="DB_Update" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="519.17175,1769.2810000000002 519.17175,1825.7310000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DB_Update" data-to="FinalCleanup" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="519.1717499999999,1896.4310000000003 519.1717499999999,1916.2060000000001 408.05899999999997,1916.2060000000001 408.05899999999997,1935.9810000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SSRF_Error" data-to="FinalCleanup" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="296.94624999999996,1879.5310000000002 296.94624999999996,1916.2060000000001 408.05899999999997,1916.2060000000001 408.05899999999997,1935.9810000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FinalCleanup" data-to="SendResponse" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="408.05899999999997,1989.7810000000002 408.05899999999997,2037.7810000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="Multer" data-to="Reject" data-label="Size &gt; 10MB OR Not Image Mime">
+  <rect x="72.59999999999998" y="1607.6810000000003" width="161.398" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="153.29899999999998" y="1622.8310000000004" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Size &gt; 10MB OR Not Image Mime</text>
+</g>
+<g class="edge-label" data-from="Multer" data-to="SaveTemp" data-label="Valid Image &amp; &lt; 10MB">
+  <rect x="351.5589999999999" y="385.014" width="112.09600000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="407.6069999999999" y="400.164" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Valid Image &amp; &lt; 10MB</text>
+</g>
+<g class="edge-label" data-from="SSRF_Check" data-to="SSRF_Error" data-label="No / Potential SSRF Attack">
+  <rect x="226.94624999999994" y="1760.8810000000003" width="139.42000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="296.65624999999994" y="1776.0310000000004" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">No / Potential SSRF Attack</text>
+</g>
+<g class="edge-label" data-from="SSRF_Check" data-to="YandexSearch" data-label="Yes / Secure Domain">
+  <rect x="461.17174999999986" y="1201.181" width="115.066" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="518.7047499999999" y="1216.3310000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Yes / Secure Domain</text>
+</g>
+<g class="node" data-id="Start" data-label="1. User Uploads Image" data-shape="stadium">
+  <rect x="197.23999999999998" y="40" width="167.17899999999997" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="280.82949999999994" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">1. User Uploads Image</text>
+</g>
+<g class="node" data-id="Multer" data-label="2. Multer Security Checks" data-shape="diamond">
+  <polygon points="280.8295,124.89999999999999 389.3865,233.457 280.8295,342.014 172.27249999999998,233.457" fill="#f59e0b" stroke="#d97706" stroke-width="2px" />
+  <text x="280.8295" y="233.457" text-anchor="middle" font-size="13" font-weight="500" fill="#fff" dy="4.55">2. Multer Security Checks</text>
+</g>
+<g class="node" data-id="Reject" data-label="400 Bad Request: Reject Upload" data-shape="rectangle">
+  <rect x="40" y="1680.9810000000002" width="227.19999999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="153.59999999999997" y="1699.4310000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">400 Bad Request: Reject Upload</text>
+</g>
+<g class="node" data-id="SaveTemp" data-label="Save File in /uploads/ &amp; Get path" data-shape="rectangle">
+  <rect x="295.19999999999993" y="458.314" width="225.718" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="408.0589999999999" y="476.764" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Save File in /uploads/ &amp; Get path</text>
+</g>
+<g class="node" data-id="DB_Init" data-label="3. Initialize Database Log
+History status: 'Processing'" data-shape="rectangle">
+  <rect x="306.31499999999994" y="543.214" width="203.48799999999997" height="53.800000000000004" rx="0" ry="0" fill="#3b82f6" stroke="#2563eb" stroke-width="2px" />
+  <text x="408.0589999999999" y="570.114" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="408.0589999999999" dy="-3.9000000000000012">3. Initialize Database Log</tspan><tspan x="408.0589999999999" dy="16.900000000000002">History status: &#39;Processing&#39;</tspan></text>
+</g>
+<g class="node" data-id="ReadBuffer" data-label="4. fs.readFileSync
+Load raw binary buffer" data-shape="rectangle">
+  <rect x="320.7644999999999" y="645.0140000000001" width="174.589" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="408.05899999999986" y="671.9140000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="408.05899999999986" dy="-3.9000000000000012">4. fs.readFileSync</tspan><tspan x="408.05899999999986" dy="16.900000000000002">Load raw binary buffer</tspan></text>
+</g>
+<g class="node" data-id="YandexPOST" data-label="5. Axios POST to Yandex AppHost" data-shape="rectangle">
+  <rect x="288.16049999999996" y="746.8140000000001" width="239.79699999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="408.0589999999999" y="765.2640000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">5. Axios POST to Yandex AppHost</text>
+</g>
+<g class="node" data-id="CBIR_Data" data-label="Obtain cbir_id &amp; uploadedImageUrl" data-shape="rectangle">
+  <rect x="287.4194999999999" y="831.7139999999999" width="241.27899999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="408.0589999999999" y="850.164" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Obtain cbir_id &amp; uploadedImageUrl</text>
+</g>
+<g class="node" data-id="SSRF_Check" data-label="6. SSRF Protection Check:
+Is URL domain in Allowed List?" data-shape="diamond">
+  <polygon points="408.05899999999997,916.614 528.8425,1037.3975 408.05899999999997,1158.181 287.27549999999997,1037.3975" fill="#ef4444" stroke="#dc2626" stroke-width="2px" />
+  <text x="408.05899999999997" y="1037.3975" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="408.05899999999997" dy="-3.9000000000000012">6. SSRF Protection Check:</tspan><tspan x="408.05899999999997" dy="16.900000000000002">Is URL domain in Allowed List?</tspan></text>
+</g>
+<g class="node" data-id="SSRF_Error" data-label="Throw Threat Alert
+Set DB Status: 'Failed'" data-shape="rectangle">
+  <rect x="212.61574999999993" y="1825.7310000000002" width="168.661" height="53.800000000000004" rx="0" ry="0" fill="#7f1d1d" stroke="#b91c1c" stroke-width="2px" />
+  <text x="296.94624999999996" y="1852.6310000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="296.94624999999996" dy="-3.9000000000000012">Throw Threat Alert</tspan><tspan x="296.94624999999996" dy="16.900000000000002">Set DB Status: &#39;Failed&#39;</tspan></text>
+</g>
+<g class="node" data-id="YandexSearch" data-label="7. Axios GET Yandex Search HTML" data-shape="rectangle">
+  <rect x="392.97475" y="1274.481" width="252.39399999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="519.17175" y="1292.931" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">7. Axios GET Yandex Search HTML</text>
+</g>
+<g class="node" data-id="RegexParse" data-label="8. RegExp HTML Parsing
+Extract active templateVersion" data-shape="rectangle">
+  <rect x="409.27674999999994" y="1359.381" width="219.78999999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="519.17175" y="1386.2810000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="519.17175" dy="-3.9000000000000012">8. RegExp HTML Parsing</tspan><tspan x="519.17175" dy="16.900000000000002">Extract active templateVersion</tspan></text>
+</g>
+<g class="node" data-id="AJAX_Payload" data-label="9. Build structured JSON payload
+Request cbirPage/fetchByCrop" data-shape="rectangle">
+  <rect x="401.1257499999999" y="1461.181" width="236.09199999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="519.1717499999999" y="1488.0810000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="519.1717499999999" dy="-3.9000000000000012">9. Build structured JSON payload</tspan><tspan x="519.1717499999999" dy="16.900000000000002">Request cbirPage/fetchByCrop</tspan></text>
+</g>
+<g class="node" data-id="YandexAJAX" data-label="10. Axios GET Yandex AJAX API" data-shape="rectangle">
+  <rect x="404.46025" y="1562.981" width="229.42299999999992" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="519.17175" y="1581.431" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">10. Axios GET Yandex AJAX API</text>
+</g>
+<g class="node" data-id="JSON_Extract" data-label="11. Parse JSON Results:
+- exactMatches
+- similarImages
+- tags
+- textFoundInImage OCR
+- identifiedObjects" data-shape="rectangle">
+  <rect x="428.91324999999995" y="1647.881" width="180.51699999999997" height="121.4" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="519.17175" y="1708.5810000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="519.17175" dy="-37.70000000000001">11. Parse JSON Results:</tspan><tspan x="519.17175" dy="16.900000000000002">- exactMatches</tspan><tspan x="519.17175" dy="16.900000000000002">- similarImages</tspan><tspan x="519.17175" dy="16.900000000000002">- tags</tspan><tspan x="519.17175" dy="16.900000000000002">- textFoundInImage OCR</tspan><tspan x="519.17175" dy="16.900000000000002">- identifiedObjects</tspan></text>
+</g>
+<g class="node" data-id="DB_Update" data-label="12. Update Database Log
+History status: 'Completed'
+Attach scraped results JSON" data-shape="rectangle">
+  <rect x="412.6112499999999" y="1825.7310000000002" width="213.12099999999995" height="70.7" rx="0" ry="0" fill="#10b981" stroke="#059669" stroke-width="2px" />
+  <text x="519.1717499999999" y="1861.0810000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="519.1717499999999" dy="-12.350000000000001">12. Update Database Log</tspan><tspan x="519.1717499999999" dy="16.900000000000002">History status: &#39;Completed&#39;</tspan><tspan x="519.1717499999999" dy="16.900000000000002">Attach scraped results JSON</tspan></text>
+</g>
+<g class="node" data-id="FinalCleanup" data-label="13. cleanup / finally block
+fs.unlinkSync: Delete temporary upload" data-shape="rectangle">
+  <rect x="273.34049999999996" y="1935.9810000000002" width="269.43699999999995" height="53.800000000000004" rx="0" ry="0" fill="#8b5cf6" stroke="#7c3aed" stroke-width="2px" />
+  <text x="408.05899999999997" y="1962.8810000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="408.05899999999997" dy="-3.9000000000000012">13. cleanup / finally block</tspan><tspan x="408.05899999999997" dy="16.900000000000002">fs.unlinkSync: Delete temporary upload</tspan></text>
+</g>
+<g class="node" data-id="SendResponse" data-label="14. Return Status 200 JSON Response to Client" data-shape="stadium">
+  <rect x="253.33349999999996" y="2037.7810000000002" width="309.45099999999996" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="408.05899999999997" y="2056.231" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">14. Return Status 200 JSON Response to Client</text>
+</g>
+</svg>
